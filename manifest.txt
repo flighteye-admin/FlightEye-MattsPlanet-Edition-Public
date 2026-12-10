@@ -1,4 +1,4 @@
-version=0.19.4
-size=1699680
-sha256=b5525b4ac5eac0a1c38fc395b2bbf467ae22f23e10d4b5e0aeb39dccd17fa9b5
-url=https://raw.githubusercontent.com/flighteye-admin/FlightEye-MattsPlanet-Edition-Public/main/releases/main-0.19.4.bin
+version=0.19.5
+size=1723648
+sha256=42bd887f65dfe883940fbf559dc2ec8c7f4846e76566383f574b6a10274d9a63
+url=https://raw.githubusercontent.com/flighteye-admin/FlightEye-MattsPlanet-Edition-Public/main/releases/main-0.19.5.bin
